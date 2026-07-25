@@ -30,7 +30,7 @@ add_adapter(lib, src_id, dst_id, adapter_action)
 from __future__ import annotations
 
 import dataclasses
-from typing import Any, Dict, Iterable, List, Optional
+from typing import Dict, Iterable, List, Optional
 
 from .skill_graph import Action, Skill, SkillContract, SkillLibrary
 

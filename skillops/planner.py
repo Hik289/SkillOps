@@ -284,7 +284,6 @@ class GraphOfGraphsPlanner:
 
     def _partial_match(self, cands: List[Skill], task: Dict[str, Any]) -> Optional[Skill]:
         """Best skill in ``cands`` whose precondition shares the most keys with ``task``."""
-        task_keys = {k for k in task.keys() if k != "task_id"}
         best, best_score = None, -1
         for s in cands:
             if not s.precondition:
@@ -302,8 +301,8 @@ class GraphOfGraphsPlanner:
 
         For each precondition key ``K`` in ``src.precondition``, replace the
         corresponding string in arguments with ``task[K]`` (case-insensitive
-        match on the source value, lower-cased emitted). Also expands ``{K}``
-        placeholders found anywhere in the operation arguments.
+        match on the source value, lower-cased emitted). It also expands
+        operation arguments that consist of a single ``{K}`` placeholder.
         """
         substitutions: Dict[str, str] = {}
         for k, v in src.precondition.items():
@@ -318,7 +317,7 @@ class GraphOfGraphsPlanner:
                 if low in substitutions:
                     new_args.append(substitutions[low])
                     continue
-                # placeholder pattern: {key}
+                # Whole-argument placeholder: {key}
                 if a.startswith("{") and a.endswith("}"):
                     key = a[1:-1]
                     if key in task:

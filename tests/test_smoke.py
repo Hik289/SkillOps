@@ -3,14 +3,10 @@ from __future__ import annotations
 
 from pathlib import Path
 
-import pytest
-
 from skillops import (
     Action,
     GraphOfGraphsPlanner,
     MaintenanceEngine,
-    Skill,
-    SkillContract,
     SkillLibrary,
 )
 from skillops import maintenance as M
