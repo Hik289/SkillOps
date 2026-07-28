@@ -53,11 +53,15 @@ CLI.
 
 ---
 
-## Repository Summary
+## At A Glance
 
-- **Scope.** How can LLM-agent skill libraries remain useful as tasks, contracts, and failure modes evolve?
-- **Method.** SkillOps adds a self-maintaining maintenance layer that audits, repairs, merges, and prunes skills outside task-time execution.
-- **Contents.** A lightweight Python API, example skill library, maintenance actions, ALFWorld demo path, and tests.
+| Artifact review question | Entry point |
+| --- | --- |
+| Research question | How can LLM-agent skill libraries remain useful as tasks, contracts, and failure modes evolve? |
+| Core method | SkillOps adds a self-maintaining maintenance layer that audits, repairs, merges, and prunes skills outside task-time execution. |
+| Included artifacts | A lightweight Python API, example skill library, maintenance actions, ALFWorld demo path, and tests. |
+| Fast validation | `python -m pytest tests -q` |
+| Paper-scale reproduction | `python run_skillops.py` and `python examples/demo.py` for the maintained skill-library path. |
 
 ## Repository Structure
 
