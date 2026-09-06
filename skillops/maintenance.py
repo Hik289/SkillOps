@@ -236,13 +236,6 @@ class MaintenanceEngine:
                 add_validator(self.library, s.skill_id, "lineage_inherited_validator")
                 report.validators_added += 1
 
-        # NOTE: repair and add_adapter require domain-specific decisions that
-        # the engine cannot make alone. Callers should invoke them directly:
-        #
-        #   repair_skill(library, sid, fixed_operation=[...])
-        #   add_adapter(library, src_id, dst_id, Action("CastType", [...]))
-        #
-        # (We intentionally do not auto-fabricate operation chains here.)
 
         # Rebuild edges after structural changes
         self.library.build_edges()
