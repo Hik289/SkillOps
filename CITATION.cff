@@ -1,0 +1,13 @@
+cff-version: 1.2.0
+message: If you use this repository, please cite it using the metadata below.
+title: 'SkillOps: Managing LLM Agent Skill Libraries as Self-Maintaining Software
+  Ecosystems'
+type: software
+authors:
+- given-names: Xinyuan
+  family-names: Song
+- given-names: Hongji
+  family-names: Pu
+- given-names: Liang
+  family-names: Zhao
+repository-code: https://github.com/Hik289/SkillOps
