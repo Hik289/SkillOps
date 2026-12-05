@@ -4,10 +4,4 @@ title: 'SkillOps: Managing LLM Agent Skill Libraries as Self-Maintaining Softwar
   Ecosystems'
 type: software
 authors:
-- given-names: Xinyuan
-  family-names: Song
-- given-names: Hongji
-  family-names: Pu
-- given-names: Liang
-  family-names: Zhao
-repository-code: https://github.com/Hik289/SkillOps
+- name: Anonymous Authors

@@ -1,11 +1,12 @@
 # SkillOps
 
+> Anonymous review version.
+
 <p align="center">
   <b>Managing LLM Agent Skill Libraries as Self-Maintaining Software Ecosystems</b>
 </p>
 
 <p align="center">
-  <a href="https://arxiv.org/abs/2605.13716"><img src="https://img.shields.io/badge/arXiv-2605.13716-b31b1b.svg" alt="arXiv"></a>
   <a href="LICENSE"><img src="https://img.shields.io/badge/License-MIT-green.svg" alt="MIT license"></a>
   <a href="pyproject.toml"><img src="https://img.shields.io/badge/Python-3.9%2B-3776AB.svg" alt="Python 3.9+"></a>
 </p>
@@ -18,9 +19,6 @@ validated, graph-organized software ecosystem that downstream agents can use
 without changing their task-time code. In the paper, SkillOps reaches
 **79.5% task success on ALFWorld**, beating the strongest baseline by
 **8.8 percentage points** with **no extra task-time LLM calls**.
-
-**Paper:** [SkillOps: Managing LLM Agent Skill Libraries as Self-Maintaining
-Software Ecosystems](https://arxiv.org/abs/2605.13716) (arXiv:2605.13716).
 
 LLM agents increasingly rely on libraries of reusable *skills*. As agents
 operate long-term, those libraries grow unbounded and degrade in quality:
@@ -81,9 +79,10 @@ CLI.
 
 ## Installation
 
+Download this branch using **Code → Download ZIP**, extract the archive, and
+open a terminal in the extracted directory.
+
 ```bash
-git clone git@github.com:Hik289/SkillOps.git
-cd SkillOps
 pip install -e .
 export OPENAI_API_KEY=sk-...   # only required for the LLM fallback
 ```
@@ -211,20 +210,6 @@ Reproduction notes are in [docs/ARTIFACT.md](docs/ARTIFACT.md): environment file
 - **Runs.** Start with the smoke or quick-start commands before full grids; record commit hash, Python version, model/backend identifiers, seeds, and command-line arguments.
 - **Data.** Large datasets, benchmark downloads, generated outputs, and API keys are not tracked. Use the data/configuration notes above to recreate or point to local copies.
 - **Reporting.** Keep raw run folders fixed for paper-scale runs and regenerate tables or figures from logged artifacts with the listed scripts.
-
-## Citation
-
-```bibtex
-@misc{pu2026skillopsmanagingllmagent,
-  title         = {SkillOps: Managing LLM Agent Skill Libraries as Self-Maintaining Software Ecosystems},
-  author        = {Xinyuan Song and Hongji Pu and Liang Zhao},
-  year          = {2026},
-  eprint        = {2605.13716},
-  archivePrefix = {arXiv},
-  primaryClass  = {cs.SE},
-  url           = {https://arxiv.org/abs/2605.13716}
-}
-```
 
 ## License
 
