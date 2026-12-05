@@ -11,7 +11,7 @@
   <a href="pyproject.toml"><img src="https://img.shields.io/badge/Python-3.9%2B-3776AB.svg" alt="Python 3.9+"></a>
 </p>
 
-![Project Overview](1.jpg)
+[![Project Overview](1.jpg)](skillops-overview.pdf)
 
 **TL;DR.** SkillOps is a drop-in maintenance layer for LLM-agent skill
 libraries. It turns a growing, messy set of reusable skills into a typed,
